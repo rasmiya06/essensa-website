@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ESSENSA | Luxury Perfumes</title>
+
+<!-- Luxury fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0c0c0c;
+    color: #eaeaea;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    border-bottom: 1px solid #222;
+}
+
+header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    color: #d4af37;
+    letter-spacing: 3px;
+}
+
+nav a {
+    color: #eaeaea;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: 600;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+nav a:hover { color: #d4af37; }
+
+/* Hero */
+.hero {
+    height: 90vh;
+    background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)),
+    url('https://images.unsplash.com/photo-1594035910387-fea47794261f?crop=entropy&cs=tinysrgb&fit=max&w=1920&q=80');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+}
+
+.hero-content {
+    color: #fff;
+    text-align: left;        /* Align to left */
+    position: relative;
+    left: 60px;              /* Move from left edge */
+    top: 50%;                /* Vertical center */
+    transform: translateY(-50%);
+    max-width: 500px;
+}
+
+.hero-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 52px;
+    color: #d4af37;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    color: #ccc;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.hero-content button {
+    padding: 12px 35px;
+    border: 1px solid #d4af37;
+    background: transparent;
+    color: #d4af37;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.hero-content button:hover {
+    background: #d4af37;
+    color: #000;
+}
+
+/* Sections */
+section {
+    padding: 80px 60px;
+}
+
+.section-title {
+    text-align: center;
+    color: #d4af37;
+    font-size: 36px;
+    margin-bottom: 50px;
+}
+
+/* Products */
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.product {
+    background: #111;
+    border: 1px solid #222;
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 30px rgba(212,175,55,0.5);
+}
+
+.product img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.product h3 {
+    color: #d4af37;
+    margin-bottom: 10px;
+}
+
+.product p {
+    font-size: 14px;
+    color: #bbb;
+    margin-bottom: 10px;
+}
+
+.price {
+    font-size: 18px;
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.buy-btn {
+    padding: 10px 25px;
+    background: #d4af37;
+    border: none;
+    color: #000;
+    cursor: pointer;
+    font-weight: 600;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.buy-btn:hover {
+    background: #fff;
+    color: #d4af37;
+}
+
+/* About */
+.about {
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+    color: #ccc;
+    line-height: 1.8;
+}
+
+/* Contact */
+.contact {
+    max-width: 600px;
+    margin: auto;
+    text-align: center;
+}
+
+.contact p {
+    margin-bottom: 10px;
+    color: #ccc;
+}
+
+/* Social icons */
+.social-icons {
+    margin-top: 15px;
+}
+
+.social-icons a {
+    display: inline-block;
+    margin: 0 10px;
+    transition: 0.3s;
+}
+
+.social-icons img {
+    width: 25px;
+    height: 25px;
+}
+
+.social-icons a:hover img {
+    filter: brightness(2);
+}
+
+/* Footer */
+footer {
+    background: #050505;
+    padding: 20px;
+    text-align: center;
+    border-top: 1px solid #222;
+    color: #777;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero-content {
+        text-align: center;
+        left: 0;
+        padding: 0 20px;
+    }
+
+    header {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <h1>ESSENSA</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h2>Essence of True Luxury</h2>
+        <p>ESSENSA perfumes are crafted for elegance, depth, and unforgettable presence in every drop.</p>
+        <button>Explore Collection</button>
+    </div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products">
+    <h2 class="section-title">Our Collection</h2>
+    <div class="products">
+        <div class="product">
+            <img src="img/i14.jpg" alt="Midnight Oud">
+            <h3>Midnight Oud</h3>
+            <p>Deep & mysterious woody notes</p>
+            <div class="price">$120</div>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+
+        <div class="product">
+            <img src="img/i13.jpg" alt="Golden Amber">
+            <h3>Golden Amber</h3>
+            <p>Warm amber luxury</p>
+            <div class="price">$110</div>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+
+        <div class="product">
+            <img src="img/i7.jpg" alt="Velvet Rose">
+            <h3>Velvet Rose</h3>
+            <p>Soft floral elegance</p>
+            <div class="price">$95</div>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+
+        <div class="product">
+            <img src="img/i9.jpg" alt="Royal Musk">
+            <h3>Royal Musk</h3>
+            <p>Bold masculine aroma</p>
+            <div class="price">$130</div>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+
+        <div class="product">
+            <img src="img/i15.jpg" alt="Obsidian Noir">
+            <h3>Obsidian Noir</h3>
+            <p>Dark seductive scent</p>
+            <div class="price">$140</div>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+
+        <div class="product">
+            <img src="img/i16.jpg" alt="Amber Night">
+            <h3>Amber Night</h3>
+            <p>Luxury evening fragrance</p>
+            <div class="price">$115</div>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+
+        <div class="product">
+            <img src="img/i5.jpg" alt="Silk Blossom">
+            <h3>Silk Blossom</h3>
+            <p>Soft feminine charm</p>
+            <div class="price">$100</div>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+
+        <div class="product">
+            <img src="img/i11.jpg" alt="Imperial Wood">
+            <h3>Imperial Wood</h3>
+            <p>Classic luxury woods</p>
+            <div class="price">$125</div>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+
+        <div class="product">
+            <img src="img/i3.jpg" alt="Golden Bloom">
+            <h3>Golden Bloom</h3>
+            <p>Powerful & intense</p>
+            <div class="price">$150</div>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+
+        <div class="product">
+            <img src="img/i2.jpg" alt="Black Elixir">
+            <h3>Black Elixir</h3>
+            <p>Luxury floral gold</p>
+            <div class="price">$105</div>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2 class="section-title">About Essensa</h2>
+    <div class="about">
+        ESSENSA is a luxury perfume brand inspired by elegance, confidence,
+        and timeless sophistication. Each fragrance is crafted with premium
+        ingredients to create unforgettable moments.
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2 class="section-title">Contact Us</h2>
+    <div class="contact">
+        <p>Email: contact@essensa.com</p>
+        <p>Phone: +1 234 567 890</p>
+        <p>Location: Paris, France</p>
+
+        <div class="social-icons">
+            <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook"></a>
+            <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram"></a>
+            <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="Twitter"></a>
+            <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/124/124034.png" alt="WhatsApp"></a>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    © 2026 ESSENSA. All Rights Reserved.
+</footer>
+
+</body>
+</html>
+
+
+
